@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use figures from this study, please cite it with the number of entries and the date."
+title: "Slowlock Screen Time Report 2027: estimated versus measured iPhone screen time"
+type: dataset
+authors:
+  - name: "Benderlabs"
+    website: "https://benderlabs.app/en/"
+url: "https://benderlabs.app/slowlock/en/study/"
+repository-code: "https://github.com/benderlabs-app/slowlock-screen-time-study"
+abstract: >-
+  Open study in which each participant first guesses yesterday's phone time and
+  then reads the measured value from iPhone Screen Time. Published are aggregated
+  estimation errors only: medians from 5 entries, breakdowns from 500 entries and
+  with at least 30 entries per group. The sample is self-selected and not
+  representative of the population.
+keywords:
+  - screen time
+  - self-report
+  - estimation error
+  - digital wellbeing
+  - iPhone
