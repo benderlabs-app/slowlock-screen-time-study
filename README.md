@@ -18,7 +18,7 @@ Ask people about their phone time and you get a smaller number than when you mea
 | Source | Method | Sample | Time per day |
 |---|---|---|---:|
 | [Bitkom Research](https://www.bitkom.org/Presse/Presseinformation/Nutzung-Smartphone-180-Minuten-pro-Tag), March 5, 2026 | Phone survey, self-estimate, January 2026 | 1,006 people aged 16 and over, 861 of them smartphone users | 3 h 00 min |
-| [KiQuNu study, part 1](https://detoxi.info/kiqunu-studie/) (detoxi Health and OFFIS), 2026 | Measured by a study app over 14 days, Android only, screen-on time, May and June 2026 | 1,285 people aged 18 to 65, self-selected | 4 h 25 min (median) |
+| [KiQuNu study, part 1](https://detoxi.info/kiqunu-studie/) (detoxi Health and OFFIS), 2026 | Measured by a study app over 14 days, Android only, screen-on time, May and June 2026 | Whole study: 1,285 people aged 18 to 65, self-selected; number measured not stated | 4 h 25 min (median) |
 | Difference | Measurement versus survey | two different samples | 1 h 25 min (+47.2%) |
 
 That difference shows the order of magnitude, not an exact estimation error: the two studies asked different people, and KiQuNu measured Android devices only. Internationally, a preregistered meta-analysis of 106 effect sizes found the same pattern: self-reported media use correlates only moderately with logged use and is rarely accurate ([Parry et al., Nature Human Behaviour 2021](https://doi.org/10.1038/s41562-021-01117-5)).
